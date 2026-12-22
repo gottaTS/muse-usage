@@ -1,10 +1,10 @@
 {
-  "raw": "The user does not have a subscription.\nUsage: 32% of free weekly limit.\nWeekly limit resets Dec 25 at 12:32 PM JST\n追加のトークン: 1%使用済み(残り19億トークン)",
+  "raw": "The user does not have a subscription.\nUsage: 33% of free weekly limit.\nWeekly limit resets Dec 25 at 12:32 PM JST\n追加のトークン: 1%使用済み(残り19億トークン)",
   "plan": "free",
   "weekly": {
-    "used_percent": 32,
+    "used_percent": 33,
     "resets_at": "2026-12-25T12:32:00+09:00",
     "resets_text": "Dec 25 at 12:32 PM JST"
   },
-  "updated_at": "2026-12-22T22:33:46+09:00"
+  "updated_at": "2026-12-22T23:48:45+09:00"
 }
