@@ -3,12 +3,12 @@
   "plan": "free",
   "weekly": {
     "used_percent": 19,
-    "resets_at": "2026-01-08T12:32:00+09:00",
+    "resets_at": "2027-01-01T12:32:00+09:00",
     "resets_text": "Jan 1 at 12:32 PM JST"
   },
   "additional_tokens": {
     "used_percent": 1,
     "remaining_text": "1.9B tokens left"
   },
-  "updated_at": "2026-12-31T20:03:48+09:00"
+  "updated_at": "2027-01-01T00:03:46+09:00"
 }
